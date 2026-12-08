@@ -1,0 +1,12 @@
+# key value 
+player_speed 100
+player_health 10
+bite_cooldown 1.0
+enemy_speed 90
+enemy_health 1
+spawn_interval 1.8
+bullet_speed 700
+fire_cooldown 2.0
+player_size 35
+zombie_size 35
+turn_speed 180
